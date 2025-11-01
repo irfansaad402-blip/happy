@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Celebration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Body */
+        body {
+            background: linear-gradient(135deg, #ff9ec3, #ffdde1);
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+        }
+
+        /* Card */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border: 4px solid #ff6f6f;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .card-title {
+            color: #e63946;
+            font-size: 2rem;
+            letter-spacing: 1px;
+        }
+
+        .card-body p {
+            font-size: 1.05rem;
+            color: #555;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+       /* Balloons */
+.balloon {
+  position: absolute;
+  bottom: -60px;
+  width: 40px;
+  height: 50px;
+  border-radius: 50%;
+  opacity: 0.9;
+  animation: float 4s linear infinite; /* Reduced from 8s to 4s for faster movement */
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+}
+
+.balloon:nth-child(1){ left: 5%; background: #ff9a9e; animation-delay: 0s; }
+.balloon:nth-child(2){ left: 20%; background: #fad0c4; animation-delay: 0.5s; }
+.balloon:nth-child(3){ left: 35%; background: #af2287; animation-delay: 1s; }
+.balloon:nth-child(4){ left: 50%; background: #073988; animation-delay: 1.5s; }
+.balloon:nth-child(5){ left: 65%; background: #194b63; animation-delay: 2s; }
+.balloon:nth-child(6){ left: 80%; background: #d6881b; animation-delay: 2.5s; }
+.balloon:nth-child(7){ left: 90%; background: #a0761c; animation-delay: 3s; }
+
+        /* Confetti */
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #fff;
+            border-radius: 50%;
+            animation: confetti 6s linear infinite;
+            opacity: 0.9;
+        }
+
+        @keyframes confetti {
+            0% { transform: translateY(0) rotate(0deg); opacity:1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity:0; }
+        }
+
+        /* Optional: add sparkle dots */
+        .sparkle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #fff;
+            border-radius: 50%;
+            opacity: 0.7;
+            animation: sparkle 4s linear infinite;
+        }
+
+        @keyframes sparkle {
+            0% { transform: scale(1) translateY(0); opacity:1; }
+            100% { transform: scale(0.5) translateY(-80vh); opacity:0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Balloons -->
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+
+    <!-- Birthday Card -->
+    <div class="d-flex flex-column justify-content-center align-items-center vh-100">
+        <div class="col-10 col-md-6 col-lg-4">
+            <div class="card">
+                <h1 class="card-title mb-3">🎉 Happy Birthday! 🎂</h1>
+                <p>Wishing you a day filled with happiness, laughter, and all your favorite treats! 💖</p>
+                <a href="/index2.html" class="btn btn-outline-dark">Celebrate Now 💕</a>
+                <p class="mt-3 text-muted">for you Sweet Person 🌸</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti -->
+    <div class="confetti" style="left:15%; animation-delay:0s;"></div>
+    <div class="confetti" style="left:35%; animation-delay:1s;"></div>
+    <div class="confetti" style="left:55%; animation-delay:2s;"></div>
+    <div class="confetti" style="left:75%; animation-delay:3s;"></div>
+    <div class="confetti" style="left:90%; animation-delay:4s;"></div>
+
+</body>
+</html>

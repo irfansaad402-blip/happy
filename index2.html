@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #eea1aa, #d66473);
+      overflow-x: hidden;
+      font-family: 'Poppins', sans-serif;
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px 0;
+    }
+
+    /* Center text */
+    .center-text {
+      width: 90%;
+      max-width: 600px;
+      margin: auto;
+      padding: 0 10px;
+      z-index: 5; /* Ensures text is always on top */
+    }
+
+    .center-text h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    .center-text p {
+      font-size: 1rem;
+      line-height: 1.5;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    /* Side images */
+    .side-img {
+      position: absolute;
+      flex-wrap: wrap;
+      top: 50%;
+      width: 15%;
+      max-width: 140px;
+      transform: translateY(-50%);
+      border-radius: 15px;
+      z-index: 1;
+      border: 3px solid #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      animation: floatSide 5s ease-in-out infinite alternate;
+    }
+
+    .left-img { left: 2%; }
+    .right-img { right: 2%; animation-direction: alternate-reverse; }
+
+    @keyframes floatSide {
+      0% { transform: translateY(-50%) translateX(0); }
+      50% { transform: translateY(-55%) translateX(0); }
+      100% { transform: translateY(-50%) translateX(0); }
+    }
+
+    /* Balloons */
+    .balloon {
+      position: absolute;
+      bottom: -60px;
+      width: 8vw;
+      max-width: 50px;
+      height: 10vw;
+      max-height: 60px;
+      border-radius: 50%;
+      opacity: 0.9;
+      animation: float 4s linear infinite; /* faster */
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+    }
+
+    .balloon:nth-child(1){ left: 5%; background: #ff9a9e; animation-delay: 0s; }
+    .balloon:nth-child(2){ left: 20%; background: #fad0c4; animation-delay: 0.5s; }
+    .balloon:nth-child(3){ left: 35%; background: #fbc2eb; animation-delay: 1s; }
+    .balloon:nth-child(4){ left: 50%; background: #a1c4fd; animation-delay: 1.5s; }
+    .balloon:nth-child(5){ left: 65%; background: #c2e9fb; animation-delay: 2s; }
+    .balloon:nth-child(6){ left: 80%; background: #ffecd2; animation-delay: 2.5s; }
+    .balloon:nth-child(7){ left: 90%; background: #fddb92; animation-delay: 3s; }
+
+    /* Confetti */
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: #fff;
+      border-radius: 50%;
+      animation: confetti 6s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes confetti {
+      0% { transform: translateY(0) rotate(0deg); opacity:1;}
+      100% { transform: translateY(-100vh) rotate(360deg); opacity:0;}
+    }
+
+    /* Sparkle confetti */
+    .sparkle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: #fff;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: sparkle 4s linear infinite;
+    }
+
+    @keyframes sparkle {
+      0% { transform: scale(1) translateY(0); opacity:1; }
+      100% { transform: scale(0.5) translateY(-80vh); opacity:0; }
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 768px) {
+      .center-text h1 { font-size: 2.2rem; }
+      .center-text p { font-size: 0.9rem; }
+      /* FIX: Hide side images on small screens for better text visibility */
+      .side-img { 
+        display: none; 
+      }
+      .balloon { width: 10vw; height: 12vw; max-width: 40px; max-height: 50px; }
+      body {
+        padding: 40px 10px; /* Adjust padding for better spacing */
+        min-height: auto;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+  <img src="download.jpg" class="side-img left-img" alt="Birthday Bear">
+  <img src="hb.jpg" class="side-img right-img" alt="Birthday Cake">
+
+  <div class="center-text">
+    <h1>🎉 **Happy Birthday!** 🎂</h1>
+    <p>
+      Happy Birthday! 🎉 Today is all about celebrating *you* – your smile, your kindness, and the joy you bring to everyone around you. May this special day be filled with laughter, sweet surprises, and all the love your heart can hold. May your year ahead sparkle with new adventures, dreams coming true, and moments that make you smile endlessly. Keep shining bright, because the world is better with you in it. Enjoy every bite of cake, every warm hug, and every joyful cheer – today is your day! 🎂💖✨
+    </p>
+  </div>
+
+  <div class="confetti" style="left:10%; animation-delay:0s;"></div>
+  <div class="confetti" style="left:30%; animation-delay:1s;"></div>
+  <div class="confetti" style="left:50%; animation-delay:2s;"></div>
+  <div class="confetti" style="left:70%; animation-delay:3s;"></div>
+  <div class="confetti" style="left:90%; animation-delay:4s;"></div>
+
+</body>
+</html>
